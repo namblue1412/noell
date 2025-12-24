@@ -69,7 +69,7 @@
 
         const loader = new THREE.TextureLoader();
         // Ảnh giữ chỗ, bạn cần thay thế bằng đường dẫn ảnh thật của bạn
-        const photoFiles = ['./anh1.jpeg', './anh2.png', './anh3.jpeg', './anh4.jpg', './anh5.png'];
+        const photoFiles = ['./anh1.jpeg', './anh2.png', './anh3.jpeg', './anh4.JPG', './anh5.png'];
         const photoTextures = [];
         photoFiles.forEach((f, i) => photoTextures[i] = loader.load(f, undefined, undefined, () => {
              // Fallback nếu không load được ảnh thì dùng màu trơn để tránh lỗi
